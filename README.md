@@ -5,7 +5,7 @@ Adds dyeable, trimmable, upgradable boxing gloves to Minecraft. They can be craf
 1. Jab - Double Attack Speed
 2. Rising - When crouching, attacking will make you do a jumping uppercut, at the cost of hunger
 3. Vulcan (Levels 1-5) - Throw a ghostly fist at your foes, at the cost of XP
-4. (NEW for 1.0 release) Soaring - When gliding with Elytra… Press and hold the button of the glove that has Soaring to hold it out for a small boost to flight speed and to knock foes out of your way! Dive into the ground to unleash a small shockwave and to reduce or even cancel fall damage. Kinetic damage to yourself is also reduced while using this ability!
+4. Soaring - When gliding with Elytra… Press and hold the button of the glove that has Soaring to hold it out for a small boost to flight speed and to knock foes out of your way! Dive into the ground to unleash a small shockwave and to reduce or even cancel fall damage. Kinetic damage to yourself is also reduced while using this ability!
 
 
 
